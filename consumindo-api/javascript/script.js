@@ -4,7 +4,8 @@ async function chamarApi() {
     try {
         const resp = await fetch(URL)
         const dados = await resp.json()
-        console.log(dados)
+        const nomes = dados.map(usuario => usuario.name)
+        console.log(nomes)
     }catch (erro) {
         console.log("Erro: ", erro)
     }
